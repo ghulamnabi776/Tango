@@ -1,0 +1,6 @@
+{
+  "name": "Core 2000 Lexicon",
+  "description": "Japanese 2,000 Core Vocabulary, JLPT Kanji index, Practice, Memorized tracking, and Flashcards with English, Urdu, and Sindhi meanings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
